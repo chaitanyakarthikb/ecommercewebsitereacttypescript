@@ -25,7 +25,6 @@ const SideBar = () => {
     maxPrice,
     setMaxPrice,
   } = filterContext as FilterContextType;
-  console.log("====================filterCOntext", filterContext);
   const [categories, setCategories] = useState<string[]>([]);
   const [keywords] = useState<string[]>([
     "apple",
@@ -37,7 +36,6 @@ const SideBar = () => {
   ]);
 
   const handleKeywordSelect = (keyWord: string) => {
-    console.log("=======keyword", keyWord);
     setKeyWord(keyWord);
   };
 
@@ -46,7 +44,6 @@ const SideBar = () => {
   };
 
   const handleMinPriceSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
-    console.log(e.target.value);
     setMinPrice(parseInt(e.target.value));
   };
 

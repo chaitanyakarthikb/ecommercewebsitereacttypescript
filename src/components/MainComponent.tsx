@@ -84,10 +84,6 @@ const MainComponent = () => {
     setFilterProducts(filtered);
   }, [category, filterQuery, minPrice, maxPrice, filter, products]);
 
-  useEffect(() => {
-    console.log("==================filterProducts", filterProducts);
-    console.log("==================products", products);
-  }, [filterProducts, products])
 
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -139,7 +135,6 @@ const MainComponent = () => {
 
   return (
     <div className="p-5">
-      <h1>This is my Main Component</h1>
       <section className="xl:w-[70rem] lg:w-[55rem] sm:w-[40rem] xs:w-[20rem] p-5">
         <div className="mb-5">
           <div className="flex flex-col sm:flex-row justify-between items-center">
